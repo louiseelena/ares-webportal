@@ -1,5 +1,7 @@
-{{#if char.is_npc}}
+{{#if this.char.npc}}
   <span class="badge npc-badge">NPC</span>
+{{else}}
+<span class="gallery-spacer"></span>
 {{/if}}
 <div class="char-icon-container {{this.char.avatar.classes}}">
     
